@@ -1,59 +1,66 @@
-# ConociendoAngular
+<!-- src/app: Es el núcleo de la aplicación. Contiene todos los componentes, servicios, modelos y la lógica de negocio que definen el comportamiento de tu web. -->
+<!-- 
+assets/: Carpeta destinada a recursos estáticos que no se procesan como código, como imágenes (.png, .jpg), archivos JSON locales, fuentes personalizadas o iconos. -->
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.4.
 
-## Development server
+# 📇 Conociendo Angular - Mi primera app en Angular.
 
-To start a local development server, run:
+Este proyecto fue realizado con la finalidad de cumplir con la **Tarea N.º 1** del curso *Desarrollo de Angular*, perteneciente a la **Diplomatura en Professional Full-Stack Developer (UTN 2026)**.
 
+El objetivo principal es poner en práctica:
+- Comprender el flujo básico de trabajo en Angular, desde la creación de un 
+proyecto hasta la visualización de datos en la vista, considerando su estructura y 
+comandos básicos de Angular CLI.
+
+
+## 📸 Funcionamiento del formulario:
+![conectando](./src/assets/Captura%20de%20pantalla%202026-02-23%20173834.png)
+
+## 🚀 Instrucciones de Instalación
+
+Sigue estos pasos para clonar y ejecutar el proyecto en tu entorno local:
+
+### 1. Clonar el repositorio
 ```bash
-ng serve
+git clone https://github.com/terminedev/tarea-n1---curso-desarrollo-de-angular---diplomatura-en-professional-full-stack-developer
+
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### 2. Ingresar a la carpeta del proyecto
 
 ```bash
-ng generate component component-name
+cd tarea-n1---curso-desarrollo-de-angular---diplomatura-en-professional-full-stack-developer
+
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### 3. Instalar dependenciasInstala las librerías necesarias listadas en el `package.json`:
 
 ```bash
-ng generate --help
+npm install
+
 ```
 
-## Building
-
-To build the project run:
+### 4. Ejecutar el proyectoLevanta el servidor de desarrollo local:
 
 ```bash
-ng build
+npm start
+
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### 5. Ver el resultadoAbre tu navegador en la dirección que indique la terminal (usualmente es la siguiente, pero puede variar):
 
-## Running unit tests
+> http://localhost:4200
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+---
 
-```bash
-ng test
-```
+## 🛠️ Tecnologías utilizadas
+* **Angular** (Componentes basados en clases y decoradores @Component)
+* **TypeScript** (Superset de JavaScript para un desarrollo robusto)
+* **CSS** (Estilos personalizados y preprocesamiento)
+* **Angular CLI** (Entorno de desarrollo y construcción)
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 👤 Créditos del autor
+* **Gastón Términe** | 2026
+* [Perfil de GitHub](https://github.com/terminedev)
+* *Curso Desarrollo de Angular, Diplomatura en Professional Full-Stack Developer (UTN 2026)*
+* Módulo 1 - Unidad 1
